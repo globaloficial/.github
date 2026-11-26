@@ -1,90 +1,80 @@
 <div align="center">
 
-<a href="https://globalbot.site"><img src="https://raw.githubusercontent.com/globaloficial/.github/main/profile/assets/global.png" alt="Global" width="120" height="120"></a>
+<img src="assets/hero.png" alt="O Global no notebook, no computador, no celular e no tablet" width="860">
 
-# Global
-
-Um chat só para o Fluxer e o Discord.
+<br>
+<br>
 
 [![Site](https://img.shields.io/badge/site-globalbot.site-0330ef?style=flat-square&labelColor=0B0B0B)](https://globalbot.site)
-[![Bot](https://img.shields.io/badge/bot-globaloficial%2Fglobal-0330ef?style=flat-square&labelColor=0B0B0B&logo=github)](https://github.com/globaloficial/global)
-[![Fluxer](https://img.shields.io/badge/Fluxer-adicionar-0330ef?style=flat-square&labelColor=0B0B0B)](https://web.fluxer.app/oauth2/authorize?client_id=1562253521942745089&scope=bot&permissions=4503600164629568)
-
-<br>
-
-<img src="https://raw.githubusercontent.com/globaloficial/.github/main/profile/assets/chat.png" alt="Mensagens do Fluxer e do Discord chegando no Global" width="640">
+[![Fluxer](https://img.shields.io/badge/Fluxer-0330ef?style=flat-square&labelColor=0B0B0B)](https://fluxer.app)
+[![Discord](https://img.shields.io/badge/Discord-0330ef?style=flat-square&labelColor=0B0B0B&logo=discord&logoColor=white)](https://discord.com)
+[![Stoat](https://img.shields.io/badge/Stoat-0330ef?style=flat-square&labelColor=0B0B0B)](https://stoat.chat)
 
 </div>
 
-<br>
-
-<h2 align="center">Sobre</h2>
-
-<p align="center">
-O Global junta comunidades do <a href="https://fluxer.app">Fluxer</a> e do Discord num mesmo chat.<br>
-Cada servidor escolhe um canal, e o que é escrito ali aparece nos canais dos outros.<br>
-Editar, apagar e responder também funciona entre os servidores.
-</p>
-
-<br>
-
-<h2 align="center">Como funciona</h2>
+---
 
 <div align="center">
-<img src="https://raw.githubusercontent.com/globaloficial/.github/main/profile/assets/fluxo.png" alt="O caminho de uma mensagem pelo Global" width="760">
+
+<picture><source media="(prefers-color-scheme: light)" srcset="assets/t-sobre-light.png"><img src="assets/t-sobre.png" alt="Sobre o Global" height="60"></picture>
+
+<br>
+
+O Global liga comunidades do Fluxer, do Discord e do Stoat num mesmo chat.<br>
+Cada servidor escolhe um canal, e o que é escrito ali aparece nos canais dos outros,<br>
+com o nome e o avatar de quem escreveu.
+
 </div>
 
-<br>
-
-<h2 align="center">O que tem</h2>
+---
 
 <div align="center">
 
-| Recurso | Descrição |
+<picture><source media="(prefers-color-scheme: light)" srcset="assets/t-recursos-light.png"><img src="assets/t-recursos.png" alt="O que o Global faz" height="60"></picture>
+
+<br>
+
+| Recurso | Como funciona |
 | --- | --- |
-| Fluxer e Discord | Servidores das duas plataformas conversam no mesmo canal |
-| Webhooks | Cada mensagem chega com o nome e o avatar de quem escreveu |
-| Sincronização | Edições, exclusões e replies acompanham a original |
-| Filtros | Links, convites, spam, palavras e mídia NSFW |
-| Pontes privadas | Ligue canais de servidores amigos com um código, fora do global |
+| **Chat global** | Um canal por servidor, conversando com todos os outros |
+| **Pontes privadas** | Ligam canais de servidores amigos, só entre eles |
+| **Filtros e automod** | Links, convites, spam, palavras e conteúdo +18 |
+| **Edições e respostas** | Editar, apagar e responder também chega nos outros servidores |
+| **Painel web** | Configura a conexão, os filtros e as mensagens pelo site |
 
 </div>
 
-<br>
-
-<h2 align="center">Repositórios</h2>
+---
 
 <div align="center">
 
-| Repositório | O que tem |
-| --- | --- |
-| [**global**](https://github.com/globaloficial/global) | O bot: filtros, retransmissão, sincronização e pontes privadas |
-| [**global_site**](https://github.com/globaloficial/global_site) | O site, com parceiros e estatísticas em tempo real |
-
-</div>
+<picture><source media="(prefers-color-scheme: light)" srcset="assets/t-repositorios-light.png"><img src="assets/t-repositorios.png" alt="Nossos repositórios" height="60"></picture>
 
 <br>
 
-<h2 align="center">Tecnologias</h2>
+| Repositório | O que é |
+| --- | --- |
+| [`global`](https://github.com/globaloficial/global) | O bot, para Fluxer, Discord e Stoat |
+| [`global_site`](https://github.com/globaloficial/global_site) | O site, as estatísticas, a documentação e o painel |
+
+</div>
+
+---
 
 <div align="center">
 
-| Parte | Tecnologias |
-| --- | --- |
-| Bot | JavaScript (Node.js 20+ ou Bun), `@fluxerjs/core`, `discord.js`, Mongoose e MongoDB |
-| Site | HTML, CSS e JavaScript puro, hospedado na Vercel |
+<picture><source media="(prefers-color-scheme: light)" srcset="assets/t-adicionar-light.png"><img src="assets/t-adicionar.png" alt="Adicione ao seu servidor" height="60"></picture>
+
+<br>
+
+<a href="https://web.fluxer.app/oauth2/authorize?client_id=1562253521942745089&scope=bot&permissions=4503600164629568"><picture><source media="(prefers-color-scheme: light)" srcset="assets/c-fluxer-light.png"><img src="assets/c-fluxer.png" alt="Adicionar o Global ao Fluxer" width="280"></picture></a>&nbsp;&nbsp;
+<a href="https://discord.com/oauth2/authorize?client_id=1570965038087413971&permissions=2252764571102209&integration_type=0&scope=applications.commands+bot"><picture><source media="(prefers-color-scheme: light)" srcset="assets/c-discord-light.png"><img src="assets/c-discord.png" alt="Adicionar o Global ao Discord" width="280"></picture></a>&nbsp;&nbsp;
+<a href="https://stoat.chat/bot/01M7ZPBRQA2YZXZMYHFF1D65P6"><picture><source media="(prefers-color-scheme: light)" srcset="assets/c-stoat-light.png"><img src="assets/c-stoat.png" alt="Adicionar o Global ao Stoat" width="280"></picture></a>
+
+<br>
+<br>
+
+[![Criado por](https://img.shields.io/badge/criado%20por-xMqR-0330ef?style=flat-square&labelColor=0B0B0B)](https://github.com/xMqRs)
+[![Apoio](https://img.shields.io/badge/apoio-Joao-0330ef?style=flat-square&labelColor=0B0B0B)](https://github.com/xMqRs)
 
 </div>
-
-<br>
-
-<h2 align="center">Participar</h2>
-
-<p align="center">
-Abra uma issue no repositório do <a href="https://github.com/globaloficial/global/issues">bot</a> ou do <a href="https://github.com/globaloficial/global_site/issues">site</a>.<br>
-Os projetos são distribuídos sob a <a href="https://polyformproject.org/licenses/noncommercial/1.0.0/">PolyForm Noncommercial 1.0.0</a>.
-</p>
-
-<br>
-
-<p align="center">Criado por xMqR · Apoiado financeiramente por Joao.</p>
